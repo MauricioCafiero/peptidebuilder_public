@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+dock-env/
+
+# Trajectories and the bulk MD artifacts live in the Zenodo record, not in git. Extracting an
+# archive on top of a clone drops these in place; they must not be committed back.
+runs/*/md/**/traj_wrapped.xtc
+runs/*/md/**/traj_wrapped.pdb
+runs/*/md/**/traj*.dcd
+runs/*/md/**/energy.csv
+runs/*/md/**/system.xml
+runs/*/md/**/*.prmtop
+runs/*/md/**/*.inpcrd
+runs/*/md/**/checkpoint*.chk
+
+# A re-run of MM/GBSA, per the README's reproduction recipe
+runs/*/md/**/mmgbsa_check/
+
+# AmberTools / MMPBSA.py scratch, written into the working directory
+_MMPBSA_*
+reference.frc
+*.nc
+
+# macOS
+.DS_Store
